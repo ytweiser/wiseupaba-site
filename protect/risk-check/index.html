@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free HIPAA risk check for ABA providers, three minutes</title>
+<meta name="description" content="Eight yes or no questions show where your ABA provider stands on HIPAA and what to fix first. Free, no sign-up, nothing is stored.">
+<link rel="canonical" href="https://wiseupaba.com/protect/risk-check/">
+<meta property="og:title" content="Free HIPAA risk check for ABA providers, three minutes"><meta property="og:description" content="Eight yes or no questions show where your ABA provider stands on HIPAA and what to fix first. Free, no sign-up, nothing is stored."><meta property="og:type" content="website"><meta property="og:url" content="https://wiseupaba.com/protect/risk-check/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600&display=swap"><link rel="stylesheet" href="/styles.css"></head><body><header class="wrap nav"><a href="/" class="logo">WISE UP<span>.</span></a><nav><ul><li><a href="/protect/">PROTECT</a></li><li><a href="/workforce/">WORKFORCE</a></li><li><a href="/pulse/">PULSE</a></li><li><a href="/cleared/">CLEARED</a></li><li><a class="btn btn-ink" href="/demo/">Book a demo</a></li></ul></nav></header><main class="wrap"><div class="rc"><p class="eyebrow">FREE, THREE MINUTES, NOTHING STORED</p><h1>Where does your provider stand on HIPAA?</h1><p class="lead">Eight questions. Answer honestly, and you will see your three biggest gaps in plain English. Your answers stay in your browser and are never sent anywhere.</p>
+<div id="qs"></div>
+<p><button id="go" class="btn btn-gold" style="border:0;font:inherit;font-size:18px;cursor:pointer">Show my result</button></p>
+<div class="res" id="res" tabindex="-1" aria-live="polite"></div>
+<p class="small" style="margin-top:32px">This check is general information, not legal advice and not a full risk analysis. It points to the parts of the HIPAA Privacy and Security Rules most often missed by ABA providers. Citations are to 45 CFR Part 164.</p></div></main>
+<script>
+var Q=[{"q": "Does your provider have a written HIPAA risk analysis, and has it been looked at again in the past year?", "t": "No written risk analysis", "w": "The Security Rule requires an accurate and thorough assessment of the risks to electronic client information (45 CFR 164.308(a)(1)(ii)(A)). It is the item regulators ask for first. The rule does not set a number of months, but a yearly review is the common standard, and the rule also requires periodic evaluation when your systems or operations change."}, {"q": "Have you named a privacy officer and a security officer in writing?", "t": "No officers named in writing", "w": "The Privacy Rule requires a named privacy official (45 CFR 164.530(a)(1)) and the Security Rule requires a named security official (45 CFR 164.308(a)(2)). One person can hold both roles, but each designation must be written down."}, {"q": "Is every phone, laptop and tablet that holds client information locked with a passcode and encrypted?", "t": "Devices not locked and encrypted", "w": "Encryption is listed as addressable in the Security Rule (45 CFR 164.312(a)(2)(iv)). That means you either do it or write down why an equal alternative is reasonable. For a lost laptop, encryption is also what can turn a reportable breach into a non-event."}, {"q": "Has every staff member completed HIPAA training, with a record of it?", "t": "Training not complete or not recorded", "w": "Both rules require training for the whole workforce, including management (45 CFR 164.308(a)(5) and 164.530(b)). New staff must be trained within a reasonable time of joining, and the training must be documented. Without a record, it did not happen as far as an investigator is concerned."}, {"q": "Do you have a signed agreement with every vendor that touches client information (record system, billing, IT support, fax, phone, shredding)?", "t": "Missing vendor agreements", "w": "A provider may let a vendor handle electronic client information only with satisfactory written assurances, usually a business associate agreement (45 CFR 164.308(b)). A vendor with no agreement on file is a gap even if the vendor itself is careful."}, {"q": "Is a person's access to client information shut off the day they leave?", "t": "Access not removed when staff leave", "w": "The Security Rule calls for procedures to end access when a staff member's arrangement ends (45 CFR 164.308(a)(3)(ii)(C)). It is listed as addressable. Same day is the practical standard, because a former employee's login is an open door."}, {"q": "Do you use two-step sign-in on email and on your record system?", "t": "No two-step sign-in", "w": "The current rule text does not name two-step sign-in. It does require you to verify that a person seeking access is who they claim to be (45 CFR 164.312(d)), and two-step sign-in is now the ordinary way to do that. HHS has also proposed updating the Security Rule, and that proposal is not final."}, {"q": "Do you have a written plan for what to do if client information is lost, stolen or exposed?", "t": "No incident plan", "w": "The Security Rule requires procedures to identify, respond to, mitigate and document security incidents (45 CFR 164.308(a)(6)). A written plan means that on the worst day, your team follows steps instead of improvising."}];
+var A=[];
+var box=document.getElementById('qs');
+Q.forEach(function(x,i){
+ var d=document.createElement('div');d.className='q';d.id='q'+i;
+ d.innerHTML='<div class="n">QUESTION '+(i+1)+' OF '+Q.length+'</div><h3></h3><div class="opts"></div>';
+ d.querySelector('h3').textContent=x.q;
+ [['yes','Yes'],['unsure','Not sure'],['no','No']].forEach(function(o){
+  var b=document.createElement('button');b.type='button';b.textContent=o[1];b.setAttribute('aria-pressed','false');
+  b.onclick=function(){A[i]=o[0];d.querySelectorAll('button').forEach(function(z){z.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');d.className='q '+(o[0]=='yes'?'g':o[0]=='unsure'?'a':'r');};
+  d.querySelector('.opts').appendChild(b);});
+ box.appendChild(d);});
+document.getElementById('go').onclick=function(){
+ var miss=[];for(var i=0;i<Q.length;i++){if(!A[i])miss.push(i)}
+ var r=document.getElementById('res');r.style.display='block';
+ if(miss.length){r.innerHTML='<h2>Almost there.</h2><p>Please answer question '+(miss[0]+1)+(miss.length>1?' and the others you skipped':'')+'.</p>';document.getElementById('q'+miss[0]).scrollIntoView({behavior:'smooth',block:'center'});return}
+ var red=[],amb=[],grn=0;
+ for(var i=0;i<Q.length;i++){if(A[i]=='yes')grn++;else if(A[i]=='no')red.push(i);else amb.push(i)}
+ var gaps=red.concat(amb).slice(0,3);
+ var h='<h2>'+grn+' of '+Q.length+' in good shape.</h2>';
+ if(!gaps.length){h+='<p>Every answer was yes. That is a strong start. A written record of each one is what makes it count when someone asks.</p>'}
+ else{h+='<p>Your biggest gaps, in plain English:</p>';gaps.forEach(function(i){h+='<div class="gap'+(A[i]=='unsure'?' a':'')+'"><h3></h3><p></p></div>'})}
+ h+='<p style="margin-top:24px"><a class="btn btn-gold" href="/demo/">See how PROTECT closes these gaps</a></p>';
+ r.innerHTML=h;
+ var els=r.querySelectorAll('.gap');gaps.forEach(function(i,k){els[k].querySelector('h3').textContent=(A[i]=='unsure'?'Find out: ':'')+Q[i].t;els[k].querySelector('p').textContent=Q[i].w});
+ r.scrollIntoView({behavior:'smooth',block:'start'});r.focus();
+};
+</script><footer class="wrap foot"><div>Free HIPAA guides for ABA providers at <a href="https://wiseuphipaa.com">wiseuphipaa.com</a>, from the makers of WiseUp PROTECT.</div><div><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; WiseUp by ABA Wiser</div></footer></body></html>
