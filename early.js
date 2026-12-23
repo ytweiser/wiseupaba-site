@@ -1,0 +1,4 @@
+(function(){var f=document.getElementById('el');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var g=function(n){var x=f.elements[n];return x?x.value.trim():''};var t=[].map.call(f.querySelectorAll('input[name=t]:checked'),function(c){return c.value}).join(', ');
+var body='Name: '+g('firstname')+'\nEmail: '+g('email')+'\nProvider: '+g('company')+'\nTools: '+t+'\nRecords system: '+g('system');
+window.location.href='mailto:tzvi@abawiser.com?subject='+encodeURIComponent('WiseUp early list')+'&body='+encodeURIComponent(body);
+document.getElementById('elok').style.display='block';document.getElementById('elok').textContent='Your email app should open with your details filled in. Press send and you are on the list.';document.getElementById('elb').style.display='none';});})();

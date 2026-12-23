@@ -231,3 +231,28 @@ h1 mark{background:#f0a93b;color:inherit;padding:0 .12em}
 @keyframes slam{0%{transform:scale(2.2) rotate(-24deg);opacity:0}12%{transform:scale(1) rotate(-8deg);opacity:1}90%{transform:scale(1) rotate(-8deg);opacity:1}100%{opacity:0}}
 @media(max-width:860px){.clocks,.dash,.pg{grid-template-columns:1fr}.stps{grid-template-columns:1fr 1fr}.stps:before{display:none}.bx{padding:72px 0}.tp .g{font-size:150px}}
 @media(max-width:560px){.stps{grid-template-columns:1fr}}
+
+.h2.sm .wrap.in2{min-height:46vh;padding-bottom:64px}.h2.sm h1{font-size:clamp(40px,6vw,88px)}
+.lt .rl,.wh .rl{border-top-color:rgba(22,28,39,.16)}.lt .rl p,.wh .rl p{opacity:1;color:#3a4252}
+.qr{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:26px 0;border-top:2px solid rgba(22,28,39,.12)}
+.qt{flex:2 1 420px}.qt b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em}.qt span{display:block;margin-top:6px;color:#4a5566;font-size:17px}
+.qb{display:flex;gap:10px;flex:0 0 auto}
+.qb button{font:inherit;font-weight:700;border:2px solid var(--ad);background:#fff;color:var(--ad);border-radius:999px;padding:12px 24px;cursor:pointer;transition:all .2s}
+.qb button:hover{transform:translateY(-2px)}.qb button.on{background:var(--ad);color:#fff}
+.resx{margin-top:40px}.resx .gaps{max-width:760px;margin:26px auto 0;text-align:left}.resx .gaps p{font-size:19px;margin:12px 0;color:#3a4252}.resx .gaps b{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;display:block;margin-bottom:8px}
+.resx .verdict.warn{color:#3a2600}
+.ck{list-style:none;padding:0;margin:0}.ck li{display:flex;gap:18px;align-items:flex-start;padding:20px 0;border-top:2px solid rgba(22,28,39,.12)}
+.ck input{width:30px;height:30px;flex:0 0 30px;accent-color:var(--ad);margin-top:4px}.ck label{font-size:20px;line-height:1.4;cursor:pointer}.ck label small{display:block;color:#4a5566;font-size:16px;margin-top:4px}.ck label a{color:var(--ad);font-weight:600;text-decoration:underline}
+.wk{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;margin:44px 0 6px}
+.tl3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.bigl a{color:inherit}
+.hubr{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;padding:40px 0;border-top:3px solid rgba(255,255,255,.35);color:#fff;transition:padding .3s}
+.hubr:hover{padding-left:24px}.hubr h3{font-size:clamp(28px,3.6vw,52px);margin:0;letter-spacing:-.03em;flex:1 1 360px}.hubr p{margin:0;flex:1 1 360px;font-size:19px;opacity:.9}.hubr b{font-size:40px}
+.fm{display:grid;gap:18px;max-width:640px}.fm label{display:block;font-weight:600;font-size:17px}.fm input[type=text],.fm input[type=email],.fm textarea{width:100%;font:inherit;padding:16px 18px;border-radius:14px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;margin-top:8px}
+.fm input::placeholder,.fm textarea::placeholder{color:rgba(255,255,255,.55)}
+.fm .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.fm .opts label{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:10px 18px;border-radius:999px;font-weight:600;cursor:pointer}
+.fm button{font:inherit;cursor:pointer;border:0}.fmok{display:none;font-size:22px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800}
+.sel{font:inherit;font-size:22px;padding:18px 22px;border-radius:16px;border:3px solid #161c27;background:#fff;color:#161c27;min-width:min(100%,380px)}
+.sl{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}.sl a{display:inline-block;padding:16px 28px;border-radius:999px;background:var(--a);color:#161c27;font-weight:700;font-size:18px}
+@media print{.navw,.mq,.ctax,footer,.noprint,.h2 .orb{display:none!important}.h2{background:#fff!important;color:#161c27!important}.h2 h1,.h2 .lead{color:#161c27!important;background:none!important;-webkit-text-fill-color:#161c27!important}.bx{padding:20px 0!important}}
+@media(max-width:860px){.tl3{grid-template-columns:1fr}.qb{width:100%}.qb button{flex:1}}
