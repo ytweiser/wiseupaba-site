@@ -1,10 +1,76 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/tools/billable",
+      "destination": "/tools/billable-session-check/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/billable-session",
+      "destination": "/tools/billable-session-check/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/can-this-session-be-billed",
+      "destination": "/tools/billable-session-check/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/scorecard",
+      "destination": "/tools/owner-scorecard/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/owner-numbers",
+      "destination": "/tools/owner-scorecard/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/notes",
+      "destination": "/tools/note-check/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/hipaa",
+      "destination": "/tools/hipaa-30-days/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/hipaa-checklist",
+      "destination": "/tools/hipaa-30-days/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/risk-check",
+      "destination": "/protect/risk-check/",
+      "permanent": true
+    },
+    {
+      "source": "/owners",
+      "destination": "/for/owners/",
+      "permanent": true
+    },
+    {
+      "source": "/state",
+      "destination": "/states/",
+      "permanent": true
+    }
+  ],
   "headers": [
-    {"source": "/(.*)", "headers": [
-      {"key": "X-Content-Type-Options", "value": "nosniff"},
-      {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}
-    ]}
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }
