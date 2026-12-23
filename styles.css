@@ -108,7 +108,7 @@ h1 mark{background:#f0a93b;color:inherit;padding:0 .12em}
 .h2 h1{font-size:clamp(50px,8vw,124px);line-height:.92;letter-spacing:-.045em;margin:0}
 .h2 h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),#fff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .h2 .lead{color:rgba(255,255,255,.86)}
-.h2 p.eyebrow{background:none!important;filter:none!important;opacity:1!important;display:block;margin:0 0 18px;color:var(--a);font-weight:700;letter-spacing:.16em;font-size:14px}
+.h2 p.eyebrow{background:none!important;filter:none!important;opacity:1!important;display:block;margin:0 0 18px;color:#fff;font-weight:700;letter-spacing:.16em;font-size:14px}
 .btn-glow{display:inline-block;border-radius:14px;padding:18px 34px;font-weight:700;font-size:18px;background:var(--a);color:#161c27;box-shadow:0 0 0 0 var(--a);animation:pl 2.6s infinite}
 @keyframes pl{0%{box-shadow:0 0 0 0 rgba(255,255,255,.35)}70%{box-shadow:0 0 0 22px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
 .btn-ghost{display:inline-block;border-radius:14px;padding:16px 30px;font-weight:600;border:2px solid rgba(255,255,255,.5);color:#fff}
