@@ -17,7 +17,7 @@ function go(t){t.classList.add('in');
  t.querySelectorAll('.ledger').forEach(seq);}
 var els=d.querySelectorAll('.rv,[data-view]');
 if(!('IntersectionObserver' in window)){els.forEach(go)}else{
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){go(e.target);io.unobserve(e.target)}})},{threshold:.2});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){go(e.target);io.unobserve(e.target)}})},{threshold:.01,rootMargin:"0px 0px -6% 0px"});
 els.forEach(function(x){io.observe(x)})}
 // tabs
 d.querySelectorAll('.tabs').forEach(function(T){var b=T.querySelectorAll('.tb'),p=T.querySelectorAll('.tp');
